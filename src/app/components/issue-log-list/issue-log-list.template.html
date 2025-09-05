@@ -1,0 +1,24 @@
+<div class="container">
+    <h2>Issue Log List</h2>
+    <button ng-click="addIssue()">Add Issue</button>
+    <table class="table-view">
+        <tr>
+            <th>Title</th>
+            <th>Region</th>
+            <th>District</th>
+            <th>Site Name</th>
+            <th>Associate Name</th>
+            <th>Date Of Occurrence</th>
+            <th>Action</th>
+        </tr>
+        <tr ng-repeat="issue in issues">
+            <td>{{issue.title}}</td>
+            <td>{{issue.region}}</td>
+            <td>{{issue.district}}</td>
+            <td>{{issue.siteName}}</td>
+            <td>{{issue.associateName}}</td>
+            <td>{{issue.dateOfOccurrence | date}}</td>
+            <td><button ng-click="editIssue(issue.id)">Edit</button></td>
+        </tr>
+    </table>
+</div>

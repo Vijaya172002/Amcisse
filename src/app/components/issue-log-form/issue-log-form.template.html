@@ -1,0 +1,121 @@
+<div class="container">
+    <h2>{{ isEdit ? 'Edit Issue' : 'Add Issue' }}</h2>
+    <form ng-submit="saveIssue()">
+
+        <!-- Title -->
+        <div class="form-group">
+            <label>Title</label>
+            <input type="text" ng-model="issue.title" required>
+        </div>
+
+        <!-- Region Dropdown -->
+        <div class="form-group">
+            <label>Region</label>
+            <select ng-model="issue.region" ng-options="r for r in regions" required></select>
+        </div>
+
+        <!-- District Dropdown -->
+        <div class="form-group">
+            <label>District</label>
+            <select ng-model="issue.district" ng-options="d for d in districts" required></select>
+        </div>
+
+        <!-- Site Name Dropdown -->
+        <div class="form-group">
+            <label>Site Name</label>
+            <select ng-model="issue.siteName" ng-options="s for s in siteNames" required></select>
+        </div>
+
+        <!-- Associate Name -->
+        <div class="form-group">
+            <label>Associate Name</label>
+            <input type="text" ng-model="issue.associateName" required>
+        </div>
+
+        <!-- Date of Occurrence -->
+        <div class="form-group">
+            <label>Date of Occurrence</label>
+            <input type="date" ng-model="issue.dateOfOccurrence" required>
+        </div>
+
+        <!-- Date of Discovery -->
+        <div class="form-group">
+            <label>Date of Discovery</label>
+            <input type="date" ng-model="issue.dateOfDiscovery">
+        </div>
+
+        <!-- Type of Operation -->
+        <div class="form-group">
+            <label>Type of Operation/Task</label>
+            <select ng-model="issue.typeOfOperationOrTask" ng-options="op for op in operations"></select>
+        </div>
+
+        <!-- Specific Error -->
+        <div class="form-group">
+            <label>Specific Error</label>
+            <select ng-model="issue.specificError" ng-options="e for e in specificErrors"></select>
+        </div>
+
+        <!-- Case Error Amount -->
+        <div class="form-group">
+            <label>Case Error Amount</label>
+            <input type="number" ng-model="issue.caseErrorAmount">
+        </div>
+
+        <!-- PID/LPN/Location -->
+        <div class="form-group">
+            <label>PID/LPN/Location</label>
+            <input type="text" ng-model="issue.pid_LPN_Location">
+        </div>
+
+        <!-- Order Number -->
+        <div class="form-group">
+            <label>Order Number</label>
+            <input type="text" ng-model="issue.orderNumber">
+        </div>
+
+        <!-- Item Code -->
+        <div class="form-group">
+            <label>Item Code</label>
+            <input type="text" ng-model="issue.itemCode">
+        </div>
+
+        <!-- Customer -->
+        <div class="form-group">
+            <label>Customer</label>
+            <input type="text" ng-model="issue.customer">
+        </div>
+
+        <!-- Manager/Supervisor Owner -->
+        <div class="form-group">
+            <label>Manager/Supervisor Owner</label>
+            <input type="text" ng-model="issue.managerOrSupervisorOwner" placeholder="Type to search">
+        </div>
+
+        <!-- Issue Description -->
+        <div class="form-group">
+            <label>Issue Description</label>
+            <textarea ng-model="issue.issueDescription"></textarea>
+        </div>
+
+        <!-- Action Proposed -->
+        <div class="form-group">
+            <label>Action Proposed</label>
+            <select ng-model="issue.actionProposed" ng-options="a for a in actions"></select>
+        </div>
+
+        <!-- Supervisor Doc Attachments -->
+        <div class="form-group">
+            <label>Supervisor Doc Attachments</label>
+            <input type="file">
+        </div>
+
+        <!-- Action Taken -->
+        <div class="form-group">
+            <label>Action Taken</label>
+            <select ng-model="issue.actionTaken" ng-options="a for a in actions"></select>
+        </div>
+
+        <button type="submit">Save</button>
+    </form>
+</div>

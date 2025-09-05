@@ -1,4 +1,4 @@
-<!doctype html>
+<!-- <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -9,5 +9,25 @@
 </head>
 <body>
   <app-root></app-root>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html ng-app="issueApp">
+<head>
+    <title>Issue Log</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.js"></script>
+
+    <!-- App scripts -->
+    <script src="app/app.module.js"></script>
+    <script src="app/app.routes.js"></script>
+    <script src="app/services/issue-log.service.js"></script>
+    <script src="app/components/issue-log-list/issue-log-list.controller.js"></script>
+    <script src="app/components/issue-log-form/issue-log-form.controller.js"></script>
+</head>
+<body>
+    <div ng-view></div>
 </body>
 </html>
